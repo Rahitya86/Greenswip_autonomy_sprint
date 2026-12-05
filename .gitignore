@@ -1,0 +1,29 @@
+# Original assignment demo video (kept locally, not committed)
+Assignment.webm
+*.webm
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+venv/
+.venv/
+
+# ROS 2 build, install, and log artifacts
+build/
+install/
+log/
+*.log
+
+# Generated TF tree / temporary artifacts
+frames.gv
+frames.pdf
+module_a_tf_tree.gv
+module_a_tf_tree.pdf
+*.tmp
+*.swp
+*~
+.DS_Store
+Thumbs.db

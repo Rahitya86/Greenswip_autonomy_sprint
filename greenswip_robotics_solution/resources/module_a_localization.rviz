@@ -1,0 +1,60 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+  - Class: rviz_common/Views
+    Name: Views
+Visualization Manager:
+  Class: ""
+  Displays:
+    - Class: rviz_default_plugins/Grid
+      Enabled: true
+      Name: Grid
+      Plane: XY
+      Plane Cell Count: 20
+      Cell Size: 1.0
+    - Class: rviz_default_plugins/TF
+      Enabled: true
+      Name: TF
+      Show Arrows: true
+      Show Axes: true
+      Show Names: true
+      Frame Timeout: 15.0
+    - Class: rviz_default_plugins/Odometry
+      Enabled: true
+      Name: Filtered Odometry (/odometry/filtered)
+      Topic:
+        Value: /odometry/filtered
+      Keep: 100
+      Shape:
+        Value: Arrow
+    - Class: rviz_default_plugins/Odometry
+      Enabled: true
+      Name: Wheel Odometry (/wheel/odom)
+      Topic:
+        Value: /wheel/odom
+      Keep: 100
+      Color: 255; 85; 0
+      Shape:
+        Value: Arrow
+  Enabled: true
+  Global Options:
+    Background Color: 48; 48; 48
+    Fixed Frame: odom
+    Frame Rate: 30
+  Name: root
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Distance: 10.0
+      Focal Point:
+        X: 0.0
+        Y: 2.0
+        Z: 0.0
+      Name: Current View
+      Pitch: 0.9
+      Yaw: 0.785
+Window Geometry:
+  Height: 760
+  Width: 1150
+  X: 20
+  Y: 40
